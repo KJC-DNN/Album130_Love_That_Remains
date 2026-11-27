@@ -18,7 +18,7 @@ Seven prayer letters of love, presence, and the weary soul. Tamil original and E
 Love that remains. He alone remains. Come, Lord Jesus.
 
 # Published
-1. GitHub:
+1. GitHub: https://github.com/KJC-DNN/Album130_Love_That_Remains/releases/tag/130.0.0
 2. Archive: album-130-love-that-remains-main-cover
 3. Zenodo: https://doi.org/10.5281/zenodo.24594167
 
